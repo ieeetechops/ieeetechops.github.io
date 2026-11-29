@@ -22,7 +22,7 @@ export default function Roadmap() {
           }
         />
 
-        <div className="mt-16 grid gap-6 lg:grid-cols-3">
+        <div className="mt-16 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {roadmap.map((col, i) => {
             const done = col.items.filter((it) => it.done).length;
             const pct = Math.round((done / col.items.length) * 100);
